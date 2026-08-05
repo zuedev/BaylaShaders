@@ -1,4 +1,4 @@
-<img src="1.png" height="100px"/>
+<img src="1.png" height="250px"/>
 
 # ASCII Art Shader (`bayla/ASCII`)
 
