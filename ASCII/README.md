@@ -1,4 +1,4 @@
-# ASCII Shader (`bayla/ASCII`)
+# ASCII Art Shader (`bayla/ASCII`)
 
 A lightweight Unity unlit and post-processing shader that transforms textures into retro ASCII art using bitmask-driven procedural glyphs.
 
