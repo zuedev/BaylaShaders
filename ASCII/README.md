@@ -51,5 +51,5 @@ To apply this shader as a full-screen camera effect:
 
 If you encounter issues or need help setting up the shader, reach out through either of the following channels:
 
-* **Discord:** https://discord.com/invite/2P7KjsxDhK`
+* **Discord:** https://discord.com/invite/2P7KjsxDhK
 * **Email:** `svalbayla@gmail.com`
