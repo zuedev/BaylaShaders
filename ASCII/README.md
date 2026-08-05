@@ -46,3 +46,10 @@ To apply this shader as a full-screen camera effect:
 To apply this shader as a full-screen camera effect:
 * **Built-in RP**: Use `Graphics.Blit` inside an `OnRenderImage` mono script.
 * **URP**: Pass the shader to a custom Scriptable Render Feature using a Blit render pass.
+
+## Support
+
+If you encounter issues or need help setting up the shader, reach out through either of the following channels:
+
+* **Discord:** https://discord.com/invite/2P7KjsxDhK`
+* **Email:** `svalbayla@gmail.com`
