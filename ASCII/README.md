@@ -1,16 +1,8 @@
 <img src="1.png" height="250px"/>
 
-# ASCII Art Shader (`bayla/ASCII`)
+# Bayla's ASCII Art Shader (`bayla/ASCII`)
 
 A lightweight Unity unlit and post-processing shader that transforms textures into retro ASCII art using bitmask-driven procedural glyphs.
-
-## Features
-
-* **Procedural Glyph Generation**: Draws characters directly via uint bitmasks without requiring external font textures or glyph atlases.
-* **Custom Ink & Palette**: Option to retain original texture colors per character cell or apply a solid ink tint (such as classic CRT green).
-* **Dynamic Luminance Mapping**: Built-in brightness, contrast, background dimming, and inversion controls for tweaking character density thresholds.
-* **Aspect Correction**: Grid scaling automatically accounts for main texture aspect ratios and custom cell spacing.
-* **VR & Instancing Ready**: Built with Unity single-pass stereo and instancing support macros.
 
 ## Properties Reference
 
@@ -44,6 +36,11 @@ The shader calculates cell luminance and maps it to seven procedural bitmask lev
 1. Create a standard Material and set its shader to `bayla/ASCII`.
 2. Assign a texture to `_MainTex`.
 3. Apply the material to a 3D Mesh or UI Canvas target.
+
+### Post-Processing Effect
+To apply this shader as a full-screen camera effect:
+* **Built-in RP**: Use `Graphics.Blit` inside an `OnRenderImage` mono script.
+* **URP**: Pass the shader to a custom Scriptable Render Feature using a Blit render pass.
 
 ### Post-Processing Effect
 To apply this shader as a full-screen camera effect:
