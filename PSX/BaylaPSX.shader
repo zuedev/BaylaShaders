@@ -3,7 +3,7 @@ Shader "bayla/PlayStation"
 {
     Properties
     {
-        [HideInInspector] _BPSX_Version ("Version", Vector) = (1, 1, 0, 0) // versioning for future upgrades; not used by the shader itself; formatted as (major, minor, patch, variant)
+        [HideInInspector] _BPSX_Version ("Version", Vector) = (1, 0, 0, 0) // versioning for future upgrades; not used by the shader itself; formatted as (major, minor, patch, variant)
 
         [Header(Base)]
         _MainTex ("Texture", 2D) = "white" {}
