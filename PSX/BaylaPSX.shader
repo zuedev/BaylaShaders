@@ -1,5 +1,5 @@
-// Recreates the PlayStation 1 look: vertex snap, affine texture warp, per-vertex Gouraud lighting, PS1 dither/posterize, and CRT scanlines, each independently toggleable. Lighting is ForwardBase only (one directional light + SH ambient; no ForwardAdd pass).
-Shader "bayla/PlayStation"
+// Recreates the PSX look: vertex snap, affine texture warp, per-vertex Gouraud lighting, PS1 dither/posterize, and CRT scanlines, each independently toggleable. Lighting is ForwardBase only (one directional light + SH ambient; no ForwardAdd pass).
+Shader "bayla/PSX"
 {
     Properties
     {
